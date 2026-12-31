@@ -37,8 +37,8 @@ I contribute to the Magento ecosystem itself: PHP 8.0 / 8.1 compatibility for Ma
 
 ## Recognition
 
-- **#3 of 392 contributors** on the [Magento Open Source Forger contributor leaderboard](https://forger.magento-opensource.com/leaderboard/contributor/user/SilinMykola) (last 12 months, as of December 2026)
-<!-- January 2027: replace with the final 2026 result and a separate line for 2027 -->
+- **#3 of 395 contributors in 2026** on the [Magento Open Source Forger leaderboard](https://forger.magento-opensource.com/leaderboard/contributor)
+<!-- 2027: add a separate line for the current year -->
 
 ## Currently Building
 
